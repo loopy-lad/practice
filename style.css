@@ -1222,6 +1222,7 @@ height: 480px
   #Third-section {
     padding-top: 2em;
     height: auto;
+    margin-bottom: 0px;
   }
   .item span {
     font-size: 0.9rem;
@@ -1238,13 +1239,7 @@ height: 480px
     margin-top: -50px;
   }
 
-  /* .third-section-carousel{
-    padding: 50px;
-    border: 0.4px solid rgb(158, 158, 158);
-    gap: 10px;
-    border-radius:20px;
-  
-} */
+
   /* Testimonials */
   #Fourth-section {
     margin-left: -10px;
